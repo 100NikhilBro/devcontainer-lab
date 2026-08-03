@@ -1,6 +1,14 @@
+
+
+
+
 # DevContainer Lab
 
 Learning and experimenting with VS Code Dev Containers, Docker-based development environments, and reproducible developer workflows.
+
+---
+
+https://github.com/user-attachments/assets/6968860c-5b95-4763-ae4e-489287b53ad3
 
 ---
 
